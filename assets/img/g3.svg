@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="800" viewBox="0 0 1000 800">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e0a43a"/><stop offset="1" stop-color="#3a2208"/></linearGradient>
+    <radialGradient id="r" cx=".3" cy=".25" r=".8"><stop offset="0" stop-color="#fff1c9" stop-opacity=".55"/><stop offset="1" stop-color="#fff1c9" stop-opacity="0"/></radialGradient>
+    <filter id="n" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .5 0"/></filter>
+  </defs>
+  <rect width="1000" height="800" fill="url(#g)"/>
+  <rect width="1000" height="800" fill="url(#r)"/>
+  <rect width="1000" height="800" filter="url(#n)" opacity=".35"/>
+  
+        <path d="M280 704 V336 A220 220 0 0 1 720 336 V704Z" fill="none" stroke="rgba(255,255,255,.35)" stroke-width="4"/>
+        <path d="M500 160 V704" stroke="rgba(255,255,255,.2)" stroke-width="3"/>
+  <text x="50" y="750" font-family="ui-monospace, Menlo, monospace" font-size="18" letter-spacing="3.6" fill="rgba(255,255,255,.7)">PHOTO PLACEHOLDER</text>
+</svg>
